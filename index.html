@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Rock Paper Scissors</title>
+</head>
+
+<body>
+    <header>
+        <h1>ROCK PAPER SCISSORS</h1>
+    </header>
+    <main>
+        <div class="cards">
+            <div id="rock" class="choice">
+                <img src="./images/rock.jpg" alt="rock">
+            </div>
+            <div id="paper" class="choice">
+                <img src="./images/paper.jpg" alt="paper">
+            </div>
+            <div id="scissors" class="choice">
+                <img src="./images/scissor.jpg" alt="Scissors">
+            </div>
+        </div>
+
+        <div class="rounds">
+            <h2>Select Total Rounds</h2>
+            <select id="rounds-select">
+                <option value="5">5 Rounds</option>
+                <option value="10">10 Rounds</option>
+                <option value="15">15 Rounds</option>
+                <option value="20">20 Rounds</option>
+                <option value="25">25 Rounds</option>
+                <option value="30">30 Rounds</option>
+            </select>
+            <button id="start-btn">Start Game</button>
+        </div>
+
+        
+  
+        
+
+
+        <div class="score-board">
+            <h2 id="round">Round: 0</h2>
+            <div class="score">
+                <p id="user-score">0</p>
+                <p>YOU</p>
+            </div>
+            <div class="score">
+                <p id="comp-score">0</p>
+                <p>COMPUTER</p>
+            </div>
+        </div>
+
+        <div class="msg-cont">
+            <p id="msg">Click Start to play!</p>
+        </div>
+
+    </main>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

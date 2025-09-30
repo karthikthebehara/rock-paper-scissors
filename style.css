@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: #081b31;
+    color: white;
+    text-align: center;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.cards {
+    width: 99vw;
+    height: 32vh;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin: 5px; */
+    gap: 100px;
+    /* margin-bottom: 10px; */
+
+}
+
+.choice {
+    width: 160px;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    /* smooth animation */
+}
+
+.choice:hover {
+    cursor: pointer;
+    transform: scale(1.08);
+    /* slight zoom */
+
+}
+
+
+.choice img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.rounds {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    width: fit-content;
+}
+
+.rounds select {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border: 2px solid #081b31;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #081b31;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.rounds select:hover {
+    background-color: #081b31;
+    color: #ffffff;
+}
+
+.rounds button {
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #081b31;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.rounds button:hover {
+    background-color: #0a3d91;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.score-board {
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    /* center horizontally */
+    align-items: center;
+    /* center vertically */
+    gap: 100px;
+    margin: 20px auto;
+    /* center scoreboard block */
+    width: fit-content;
+    /* shrink to fit content */
+}
+
+.score {
+    display: flex;
+    /* make it a flex container */
+    flex-direction: column;
+    /* stack score and label vertically */
+    justify-content: center;
+    /* center vertically */
+    align-items: center;
+    /* center horizontally */
+    width: 100px;
+    /* border: 2px solid yellow; */
+    text-align: center;
+    /* ensure text aligns center */
+    font-size: 2rem;
+}
+
+#user-score,
+#comp-score {
+    font-size: 4rem;
+}
+
+
+.msg-cont {
+
+    justify-self: center;
+    align-items: center;
+    margin: 10px;
+}
+
+#msg {
+    background-color: #081b31;
+    color: white;
+    display: flex;
+    /* make it a flex container */
+    flex-direction: column;
+    /* stack score and label vertically */
+    justify-content: center;
+    /* center vertically */
+    align-items: center;
+    font-size: 2rem;
+    border-radius: 10px;
+    height: 60px;
+    padding: 5px;
+    margin: 5px;
+
+
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .score-board {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .score-board .score {
+        display: flex;
+    }
+    #msg {
+        font-size: 1.5rem;
+        padding: 5px;
+    }
+    .rounds {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .cards {
+        height: 23vh;
+        flex-wrap: nowrap; /* keep choices in a row */
+        gap: 20px;
+        overflow-x: auto; /* allow horizontal scroll if needed */
+    }
+    .choice {
+        width: 100px; /* smaller size for mobile */
+        height: 100px;
+        flex-shrink: 0; /* prevent shrinking too much */
+    }
+}
